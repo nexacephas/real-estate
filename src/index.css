@@ -1,0 +1,257 @@
+/* ============================
+   GOOGLE FONTS
+============================ */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap");
+
+/* ============================
+   CSS RESET
+============================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: #ffffff;
+  color: #16181D; /* dark text for light bg */
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============================
+   DESIGN TOKENS
+============================ */
+:root {
+  /* COLORS */
+  --color-black: #0E0E10;
+  --color-charcoal: #f8f9fa; /* cards and sections on light bg */
+  --color-white: #FFFFFF;
+
+  --color-gold: #C6A55B;
+  --color-gold-dark: #B38E4E;
+  --color-indigo: #4F46E5;
+
+  --color-gray-100: #F3F4F6;
+  --color-gray-300: #9CA3AF;
+  --color-gray-500: #6B7280;
+  --color-gray-700: #374151;
+
+  /* TYPOGRAPHY */
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 3rem;
+  --text-4xl: 4rem;
+
+  /* SPACING (8px SYSTEM) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  /* RADIUS */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* SHADOWS */
+  --shadow-sm: 0 6px 16px rgba(0,0,0,0.08);
+  --shadow-md: 0 14px 40px rgba(0,0,0,0.15);
+  --shadow-lg: 0 30px 80px rgba(0,0,0,0.25);
+
+  /* ANIMATION */
+  --ease-premium: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================
+   TYPOGRAPHY
+============================ */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-black);
+}
+
+h1 { font-size: var(--text-4xl); }
+h2 { font-size: var(--text-3xl); }
+h3 { font-size: var(--text-2xl); }
+h4 { font-size: var(--text-xl); }
+
+p {
+  font-size: var(--text-base);
+  color: var(--color-gray-700);
+  max-width: 65ch;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ============================
+   LAYOUT HELPERS
+============================ */
+.container {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: var(--space-6);
+}
+
+.section {
+  padding-block: var(--space-8);
+}
+
+/* ============================
+   BUTTONS
+============================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: var(--radius-md);
+  padding: 14px 28px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.4s var(--ease-premium);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-gold), var(--color-gold-dark));
+  color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+}
+
+.btn-secondary:hover {
+  background: rgba(198,165,91,0.1);
+}
+
+/* ============================
+   CARDS
+============================ */
+.card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: all 0.5s var(--ease-premium);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+/* ============================
+   IMAGES
+============================ */
+.img-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ============================
+   PREMIUM ANIMATIONS
+============================ */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 0.9s var(--ease-premium) forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================
+   SCROLLBAR (PREMIUM)
+============================ */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-gray-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    var(--color-gold),
+    var(--color-gold-dark)
+  );
+  border-radius: var(--radius-pill);
+}
+
+/* ============================
+   FORMS
+============================ */
+input,
+select {
+  width: 100%;
+  padding: 14px;
+  background: var(--color-gray-100);
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+  color: var(--color-black);
+  transition: border 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--color-gold);
+}
+
+/* ============================
+   UTILITIES
+============================ */
+.text-gold {
+  color: var(--color-gold);
+}
+
+.bg-light {
+  background: var(--color-gray-100);
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

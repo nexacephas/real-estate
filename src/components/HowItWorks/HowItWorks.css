@@ -1,0 +1,85 @@
+/* ============================
+   HOW IT WORKS
+============================ */
+.how-section {
+  background: linear-gradient(
+    180deg,
+    #f9fafb 0%,
+    #ffffff 100%
+  );
+  text-align: center;
+}
+
+/* ============================
+   HEADER
+============================ */
+.how-header {
+  max-width: 600px;
+  margin-inline: auto;
+  margin-bottom: var(--space-8);
+}
+
+.how-header p {
+  color: var(--color-gray-500);
+}
+
+/* ============================
+   GRID
+============================ */
+.how-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+/* ============================
+   CARD
+============================ */
+.how-card {
+  position: relative;
+  padding: var(--space-7) var(--space-5);
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.4s var(--ease-premium);
+}
+
+.how-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-md);
+}
+
+/* ============================
+   STEP NUMBER
+============================ */
+.step-number {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-size: 3rem;
+  font-weight: 700;
+  color: rgba(198,165,91,0.18);
+  pointer-events: none;
+}
+
+/* ============================
+   ICON
+============================ */
+.how-icon {
+  font-size: 2rem;
+  color: var(--color-gold);
+  margin-bottom: var(--space-4);
+}
+
+/* ============================
+   TEXT
+============================ */
+.how-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: var(--space-3);
+}
+
+.how-card p {
+  font-size: 0.95rem;
+  color: var(--color-gray-500);
+}

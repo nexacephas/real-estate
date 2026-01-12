@@ -1,0 +1,52 @@
+/* ============================
+   CTA SECTION
+============================ */
+.cta-section {
+  padding: 100px 0;
+  background: radial-gradient(
+    circle at top,
+    rgba(198, 165, 91, 0.15),
+    transparent 60%
+  );
+}
+
+/* ============================
+   CARD
+============================ */
+.cta-card {
+  max-width: 780px;
+  margin: auto;
+  text-align: center;
+  background: var(--color-dark);
+  color: var(--color-white);
+  padding: 70px 60px;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(198, 165, 91, 0.25);
+  box-shadow: var(--shadow-lg);
+}
+
+/* ============================
+   TEXT
+============================ */
+.cta-card h2 {
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  margin-bottom: var(--space-4);
+}
+
+.cta-card p {
+  color: var(--color-gray-300);
+  max-width: 560px;
+  margin: auto;
+  margin-bottom: var(--space-6);
+  line-height: 1.7;
+}
+
+/* ============================
+   ACTIONS
+============================ */
+.cta-actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}

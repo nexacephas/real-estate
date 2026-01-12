@@ -1,0 +1,231 @@
+/* ============================
+   FOOTER
+============================ */
+.footer {
+  background: #ffffff;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  padding-top: 80px;
+  margin-top: 120px;
+  position: relative;
+  z-index: 10;
+}
+
+/* ============================
+   NEWSLETTER
+============================ */
+.newsletter-section {
+  padding: 60px 0;
+  background: rgba(198,165,91,0.05);
+}
+
+.newsletter-card {
+  max-width: 680px;
+  margin: auto;
+  text-align: center;
+  padding: 50px;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  background: var(--color-white);
+}
+
+.newsletter-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: var(--space-3);
+}
+
+.newsletter-card p {
+  color: var(--color-gray-600);
+  margin-bottom: var(--space-5);
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.newsletter-form input {
+  flex: 1;
+  min-width: 220px;
+  padding: 12px 16px;
+  border: 1px solid var(--color-gray-300);
+  border-radius: var(--radius-md);
+}
+
+.newsletter-form button {
+  min-width: 140px;
+}
+
+/* ============================
+   GRID
+============================ */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 60px;
+  padding-top: 60px;
+}
+
+/* BRAND */
+.footer-brand h3 {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  margin-bottom: 14px;
+}
+
+.footer-brand h3 span {
+  color: var(--color-gold);
+}
+
+.footer-brand p {
+  color: var(--color-gray-600);
+  max-width: 320px;
+  line-height: 1.7;
+}
+
+/* LINKS */
+.footer-links h4 {
+  font-size: 1rem;
+  margin-bottom: 16px;
+  color: #000;
+}
+
+.footer-links ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links a,
+.footer-links li {
+  font-size: 0.9rem;
+  color: var(--color-gray-600);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--color-gold);
+}
+
+/* SOCIAL */
+.footer-social h4 {
+  margin-bottom: 16px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 14px;
+}
+
+.social-icons a {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-pill);
+  background: rgba(198, 165, 91, 0.12);
+  color: var(--color-gold);
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: var(--color-gold);
+  color: #000;
+}
+
+/* BOTTOM BAR */
+.footer-bottom {
+  text-align: center;
+  padding: 20px;
+  margin-top: 60px;
+  font-size: 0.85rem;
+  color: var(--color-gray-500);
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* ============================
+   FLOATING BUTTONS
+============================ */
+.floating-buttons {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 10000;
+}
+
+.btn-float {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-pill);
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+  color: #fff;
+  background: var(--color-gold);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-float:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-float.whatsapp {
+  background: #25d366;
+}
+
+.btn-float.call {
+  background: var(--color-gold);
+}
+
+/* ============================
+   SCROLL-TO-TOP BUTTON
+============================ */
+.scroll-top {
+  position: fixed;
+  bottom: 100px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-pill);
+  background: var(--color-gold);
+  color: #000;
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+  box-shadow: var(--shadow-md);
+  cursor: pointer;
+  z-index: 10000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.scroll-top:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 500px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

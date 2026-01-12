@@ -1,0 +1,72 @@
+/* ============================
+   WHY CHOOSE US
+============================ */
+.why-section {
+  background: #ffffff;
+}
+
+/* ============================
+   GRID
+============================ */
+.why-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+/* ============================
+   LEFT CONTENT
+============================ */
+.why-content p {
+  color: var(--color-gray-500);
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-6);
+}
+
+/* ============================
+   FEATURES GRID
+============================ */
+.why-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5);
+}
+
+/* ============================
+   FEATURE CARD
+============================ */
+.why-card {
+  background: var(--color-white);
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.4s var(--ease-premium);
+}
+
+.why-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-md);
+}
+
+/* ============================
+   ICON
+============================ */
+.why-icon {
+  font-size: 1.8rem;
+  color: var(--color-gold);
+  margin-bottom: var(--space-4);
+}
+
+/* ============================
+   TEXT
+============================ */
+.why-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: var(--space-2);
+}
+
+.why-card p {
+  font-size: 0.9rem;
+  color: var(--color-gray-500);
+}

@@ -1,0 +1,74 @@
+/* ============================
+   STATS SECTION
+============================ */
+.stats-section {
+  background: #ffffff;
+  text-align: center;
+}
+
+/* ============================
+   HEADER
+============================ */
+.stats-header {
+  max-width: 620px;
+  margin-inline: auto;
+  margin-bottom: var(--space-8);
+}
+
+.stats-header p {
+  color: var(--color-gray-500);
+}
+
+/* ============================
+   GRID
+============================ */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-6);
+}
+
+/* ============================
+   CARD
+============================ */
+.stat-card {
+  padding: var(--space-7) var(--space-5);
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.4s var(--ease-premium);
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-md);
+}
+
+/* ============================
+   ICON
+============================ */
+.stat-icon {
+  font-size: 2.2rem;
+  color: var(--color-gold);
+  margin-bottom: var(--space-4);
+}
+
+/* ============================
+   VALUE
+============================ */
+.stat-value {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: var(--color-black);
+  margin-bottom: var(--space-2);
+}
+
+/* ============================
+   LABEL
+============================ */
+.stat-label {
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-gray-500);
+}
